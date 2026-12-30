@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local config / secrets
+.env
+
+# Data (source documents, generated index, removed files, feedback)
+data/
+
+# Editor / private assets
+.vscode/
